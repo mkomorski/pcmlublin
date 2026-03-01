@@ -11,10 +11,8 @@ export default function Kontakt() {
 
       <h2>Mapa dojazdu</h2>
       <iframe
+        className="map-iframe"
         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d624.3983908855605!2d22.54595427343852!3d51.24497977119877!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47225764432c79c5%3A0x6ada4a26c15f246e!2zT2Jyb8WEY8OzdyBQb2tvanUsIEx1Ymxpbg!5e0!3m2!1spl!2spl!4v1456342555536"
-        width={700}
-        height={250}
-        style={{ border: 0, borderRadius: 10 }}
         allowFullScreen
         title="Mapa dojazdu"
       />

@@ -13,7 +13,6 @@ export function MediatorCard({ name, bio, image }: Mediator) {
         <p className="b">{name}</p>
         <p className="bio" style={{ maxHeight: expanded ? 2000 : 60 }}>{bio}</p>
       </div>
-      <p style={{ clear: "both" }} />
       <button
         type="button"
         className="przycisk3"
@@ -22,7 +21,6 @@ export function MediatorCard({ name, bio, image }: Mediator) {
       >
         {expanded ? "zwiń" : "czytaj więcej"}
       </button>
-      <p style={{ clear: "both" }} />
     </div>
   );
 }
