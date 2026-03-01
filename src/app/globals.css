@@ -92,6 +92,7 @@ h1 {
   display: block;
   line-height: 0;
   top: 0;
+  transition: opacity 0.35s ease;
 }
 
 .header__logo {
@@ -134,14 +135,19 @@ h1 {
   .header__inner {
     position: relative;
     justify-content: flex-end;
-    padding-left: 140px; /* miejsce na logo absolute */
+    padding-left: 166px; /* miejsce na logo 150px + left 16px */
   }
 
   .header__logo-link {
     position: absolute;
     left: 16px;
-    width: 120px;
-    height: 120px;
+    width: 150px;
+    height: 150px;
+  }
+
+  .header__logo-link--scrolled {
+    opacity: 0;
+    pointer-events: none;
   }
 
   .header__logo {
@@ -156,7 +162,7 @@ h1 {
   .slider,
   #slider {
     margin-top: 0;
-    padding-top: 120px;
+    padding-top: 150px;
   }
 }
 

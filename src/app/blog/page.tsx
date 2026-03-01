@@ -1,3 +1,10 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Blog",
+  description: "Blog Polskiego Centrum Mediacji Oddział w Lublinie – wkrótce.",
+};
+
 export default function Blog() {
   return (
     <div>

@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "O nas",
+  description:
+    "PCM Oddział Lublin – historia, zarząd, czym się zajmujemy. Polskie Centrum Mediacji, mediacje sądowe i pozasądowe w Lublinie.",
+};
+
 export default function Onas() {
   return (
     <div>

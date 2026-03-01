@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "O mediacji",
+  description:
+    "Czym jest mediacja, mocne strony i cel mediacji. Polskie Centrum Mediacji Oddział w Lublinie.",
+};
+
 export default function Omediacji() {
   return (
     <div>

@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Koszty mediacji",
+  description:
+    "Koszty mediacji sądowych i pozasądowych. Taryfikator opłat PCM Oddział w Lublinie, staże dla mediatorów.",
+};
+
 export default function Koszty() {
   return (
     <div>

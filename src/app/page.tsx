@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Strona główna",
+  description:
+    "Polskie Centrum Mediacji Oddział w Lublinie – mediacje sądowe i pozasądowe. Lokal przy ul. Obrońców Pokoju, Lublin.",
+};
+
 export default function Home() {
   return (
     <div>

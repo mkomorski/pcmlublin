@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Jak skorzystać z mediacji",
+  description:
+    "Jak skorzystać z mediacji – skierowanie sądu lub wniosek o mediację. PCM Oddział w Lublinie.",
+};
+
 export default function Jakskorzystac() {
   return (
     <div style={{ marginTop: 20, fontSize: 14, lineHeight: 1.6 }}>

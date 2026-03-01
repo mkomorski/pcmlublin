@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import { ContactForm } from "@/components/ContactForm";
+
+export const metadata: Metadata = {
+  title: "Kontakt",
+  description:
+    "Kontakt do PCM Oddział Lublin: ul. Obrońców Pokoju 2A lok. 100, tel. 692-074-422, pcmlublin1@mediator.org.pl. Mapa dojazdu i formularz.",
+};
 
 export default function Kontakt() {
   return (

@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Przebieg mediacji",
+  description:
+    "Etapy mediacji – wstępne posiedzenia, posiedzenie z obiema stronami, ugoda. PCM Lublin.",
+};
+
 export default function Przebieg() {
   return (
     <div>
