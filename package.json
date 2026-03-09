@@ -4,8 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "copy-assets": "cp -r ../img public/ 2>/dev/null; cp ../picrep.png public/ 2>/dev/null; true",
+    "prebuild": "npm run copy-assets",
     "build": "next build",
     "start": "next start",
+    "preview": "npx serve out -p 3000",
     "lint": "eslint"
   },
   "dependencies": {

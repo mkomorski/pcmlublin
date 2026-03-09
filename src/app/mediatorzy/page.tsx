@@ -9,12 +9,18 @@ export const metadata: Metadata = {
 };
 
 export default function Mediatorzy() {
+  const surname = (name: string) => name.split(/\s+/).pop() ?? name;
+  const sorted = [...MEDIATORS].sort((a, b) =>
+    surname(a.name).localeCompare(surname(b.name), "pl")
+  );
   return (
-    <div>
+    <div className="mediatorzy-page">
       <h1>Mediatorzy</h1>
-      {MEDIATORS.map((m) => (
-        <MediatorCard key={m.name} name={m.name} bio={m.bio} image={m.image} />
-      ))}
+      <div className="mediator-list">
+        {sorted.map((m) => (
+          <MediatorCard key={m.name} name={m.name} bio={m.bio} image={m.image} />
+        ))}
+      </div>
     </div>
   );
 }

@@ -13,21 +13,34 @@ export default function Koszty() {
 
       <h3>Mediacje sądowe</h3>
       <p>
-        W sprawach rodzinnych, cywilnych, gospodarczych i pracowniczych koszty mediacji skierowanej przez sąd reguluje Rozporządzenie Ministra Sprawiedliwości z dnia 20 czerwca 2016 r. w sprawie wysokości wynagrodzenia i podlegających zwrotowi wydatków mediatora w postępowaniu cywilnym (poz. 921).
+        W sprawach rodzinnych, cywilnych, gospodarczych i pracowniczych koszty mediacji skierowanej przez sąd reguluje Rozporządzenie Ministra Sprawiedliwości z dnia 12 lutego 2026 r. w sprawie wysokości wynagrodzenia i podlegających zwrotowi wydatków mediatora w postępowaniu cywilnym (Dz.U. z 2026 r. poz. 170), obowiązujące od 17 lutego 2026 r.
       </p>
       <ul style={{ fontSize: 14, textAlign: "justify", lineHeight: "22px" }}>
-        <li>W sprawach o prawa majątkowe wynagrodzenie mediatora wynosi 1% wartości przedmiotu sporu, jednak nie mniej niż 150 złotych i nie więcej niż 2000 złotych za całość postępowania mediacyjnego.</li>
-        <li>W sprawach, w których wartość przedmiotu sporu nie da się ustalić wynagrodzenie mediatora za pierwsze posiedzenie 150 złotych, a za każde kolejne 100 złotych, łącznie nie więcej niż 450 złotych.</li>
         <li>
-          Zwrotowi podlegają udokumentowane i niezbędne wydatki mediatora poniesione w związku z przeprowadzeniem mediacji na pokrycie kosztów:
+          <strong>Sprawy o prawa majątkowe o wartości przedmiotu sporu do 200 000 zł</strong> – wynagrodzenie mediatora wynosi 2% wartości przedmiotu sporu, jednak niemniej niż 300 złotych i niewięcej niż 4 000 złotych za całość postępowania mediacyjnego. <strong>Powyżej 200 000 zł</strong> – wynagrodzenie wynosi 4 000 złotych oraz 1% od nadwyżki ponad 200 000 złotych, niewięcej jednak niż 8 000 złotych za całość. Wynagrodzenie zaokrągla się w górę do pełnego złotego.
+        </li>
+        <li>
+          <strong>Sprawy o prawa majątkowe bez możliwości ustalenia wartości oraz sprawy o prawa niemajątkowe</strong> – wynagrodzenie za pierwsze posiedzenie 300 złotych, za każde kolejne 200 złotych, łącznie niewięcej niż 900 złotych za całość postępowania mediacyjnego.
+        </li>
+        <li>
+          W sprawach, o których mowa wyżej, <strong>wynagrodzenie za postępowanie mediacyjne bez posiedzenia mediacyjnego</strong> wynosi 300 złotych za całość.
+        </li>
+        <li>
+          <strong>Zwrotowi podlegają</strong> udokumentowane i niezbędne wydatki mediatora poniesione w związku z przeprowadzeniem mediacji na pokrycie kosztów:
           <ol>
             <li>przejazdów – w wysokości i na warunkach określonych w przepisach dotyczących wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej z tytułu podróży służbowej;</li>
-            <li>wynajmu pomieszczenia niezbędnego do przeprowadzenia posiedzenia mediacyjnego, w wysokości nieprzekraczającej 70 złotych za jedno posiedzenie – koszt za wynajem pomieszczeń PCM O/Lublin to – 30 złotych (Taryfikator Opłat Mediacyjnych Polskie Centrum Mediacji Oddział w Lublinie I pkt c);</li>
-            <li>korespondencji, w wysokości nieprzekraczającej 30 złotych.</li>
+            <li>najmu pomieszczenia niezbędnego do przeprowadzenia posiedzenia mediacyjnego – w wysokości nieprzekraczającej 110 złotych za jedno posiedzenie (koszt wynajmu pomieszczeń PCM O/Lublin – 30 złotych, Taryfikator Opłat Mediacyjnych PCM O/Lublin I pkt c);</li>
+            <li>korespondencji – w wysokości nieprzekraczającej 50 złotych.</li>
           </ol>
         </li>
+        <li>
+          W razie <strong>nieprzystąpienia stron do mediacji</strong> mediatorowi przysługuje zwrot poniesionych wydatków w wysokości nieprzekraczającej 110 złotych.
+        </li>
       </ul>
-      <p className="gruby">Do podanych cen doliczany jest podatek VAT.</p>
+      <p className="gruby">Wynagrodzenie i wydatki mediatora będącego podatnikiem VAT podwyższa się o kwotę podatku od towarów i usług zgodnie z przepisami o VAT.</p>
+      <p style={{ fontSize: 14 }}>
+        <em>Sprawy skierowane przez sąd do mediacji przed 17 lutego 2026 r. rozliczane są na podstawie przepisów dotychczasowych.</em>
+      </p>
       <p>
         Z dyspozycji art. 79 ust. 1 pkt 1 Ustawy z dnia 28 lipca 2005 r. o kosztach sądowych w sprawach cywilnych (Dz. U. z 2016 poz. 623) wynika, iż w chwili zawarcia ugody przed mediatorem, w toku prowadzonego postępowania strona nabywa prawo do zwrotu 3/4 uiszczonej opłaty należnej za wszczęcie przedmiotowej sprawy, zaś prawo do zwrotu całej opłaty wówczas gdy postępowanie zakończy się zawarciem ugody przed rozpoczęciem rozprawy przed sądem pierwszej instancji.
       </p>

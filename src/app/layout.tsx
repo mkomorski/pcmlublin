@@ -58,6 +58,10 @@ export const metadata: Metadata = {
   alternates: { canonical: SITE_URL },
   viewport: "width=device-width, initial-scale=1",
   category: "mediation",
+  icons: {
+    icon: "/img/logo.png",
+    apple: "/img/logo.png",
+  },
 };
 
 export default function RootLayout({

@@ -13,8 +13,8 @@ export default function Kontakt() {
       <h1>Kontakt</h1>
       <h2>Dane kontaktowe</h2>
       <h3>Adres: ul. Obrońców Pokoju 2A lok. 100, 20-030 Lublin</h3>
-      <h3>Telefon: 692-074-422</h3>
-      <h3>E-mail: pcmlublin1@mediator.org.pl</h3>
+      <h3>Telefon: 605722051</h3>
+      <h3>E-mail: biuro@pcmlublin.pl</h3>
 
       <h2>Mapa dojazdu</h2>
       <iframe

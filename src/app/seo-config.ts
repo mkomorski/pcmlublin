@@ -13,13 +13,13 @@ export const ORGANIZATION = {
   name: "Polskie Centrum Mediacji Oddział w Lublinie",
   legalName: "Polskie Centrum Mediacji",
   url: SITE_URL,
-  email: "pcmlublin1@mediator.org.pl",
-  telephone: "+48692074422",
+  email: "biuro@pcmlublin.pl",
+  telephone: "+48605722051",
   address: {
     streetAddress: "ul. Obrońców Pokoju 2A lok. 100",
     addressLocality: "Lublin",
     postalCode: "20-030",
     addressCountry: "PL",
   },
-  sameAs: ["https://www.facebook.com/PolskieCentrumMediacjiOLublin/"],
+  sameAs: ["https://www.facebook.com/PolskieCentrumMediacjiOLublin"],
 };
