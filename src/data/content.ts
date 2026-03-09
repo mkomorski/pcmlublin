@@ -30,6 +30,21 @@ Prowadzi mediacje w zakresie:
 Certyfikowany trener, szkoleniowiec, doradca do spraw rozwiązywania konfliktów oraz superwizor w zakresie mediacji. Przeprowadził kilka tysięcy udokumentowanych mediacji. Wykładowca w dziedzinie mediacji na kilku wyższych uczelniach w Polsce. Członek PCM Oddział w Lublinie.`,
   },
   {
+    name: "Paweł Kłudka",
+    image: "/img/ludzie/kludka.png",
+    bio: `Absolwent WPiA UMCS w Lublinie (kierunek prawo). Dyplom studiów podyplomowych Planning & Marketing, University of Illinois at Urbana Champaign (USA). Studia podyplomowe na WPiA Uniwersytetu Łódzkiego – mediacja w sprawach gospodarczych z elementami wiedzy pozaprawnej. Specjalistyczne szkolenia dla mediatorów cywilnych, gospodarczych i karnych w PCM w Warszawie.
+
+Stały mediator w sprawach cywilnych, rodzinnych, gospodarczych i pracowniczych przy Sądzie Okręgowym w Lublinie, Zamościu i Warszawie; wpisany do wykazu osób godnych zaufania w sprawach karnych (Prezes Sądu Okręgowego w Lublinie).
+
+Ponad 20-letnia praktyka negocjatora handlowego oraz doświadczenie menedżerskie w bankowości (BPH S.A., Pekao S.A., Deutsche Bank).
+
+Specjalizuje się w mediacjach:
+• cywilnych
+• gospodarczych
+• rodzinnych
+• pracowniczych`,
+  },
+  {
     name: "Magdalena Zatorska",
     image: "/img/ludzie/zatorska.png",
     bio: `Kontakt: tel. 722 07 67 67, mzatorska.pcmlublin@gmail.com. Adres do korespondencji: 21-002 Natalin, ul. Modrzewiowa 6.
@@ -115,6 +130,10 @@ Szkolenia specjalistyczne (Polskie Centrum Mediacji – w ramach studiów podypl
 • mediacja w postępowaniu administracyjnym
 • mediacja w postępowaniu cywilnym i gospodarczym
 • mediacja rówieśnicza, szkolna, oświatowa oraz w sprawach nieletnich
-• mediacja w postępowaniu z prawa pracy i mediacja w organizacji`,
+• mediacja w postępowaniu z prawa pracy i mediacja w organizacji
+
+Zakres mediacji:
+• rodzinne
+`,
   },
 ];

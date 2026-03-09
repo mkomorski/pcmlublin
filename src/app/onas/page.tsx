@@ -26,7 +26,7 @@ export default function Onas() {
         <span className="gruby">Joanna Antoszewska-Komorska</span> – Prezes Zarządu<br />
         <span className="mail">mediator@antoszewska.pl | +48605722051</span><br /><br />
         <span className="gruby">Maria Leśniak-Gorgol</span> – Wiceprezes Zarządu<br />
-        <span className="mail">gorgol.radca@gmail.com | +48 600149591</span><br /><br />
+        <span className="mail">gorgol.radca@gmail.com | +48600149591</span><br /><br />
         <span className="gruby">Magdalena Zatorska</span> – Skarbnik<br />
         <span className="mail">mzatorska.pcmlublin@gmail.com | +48722076767</span>
       </p>
