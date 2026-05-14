@@ -12,16 +12,23 @@ export const MEDIATORS: Mediator[] = [
   {
     name: "Joanna Antoszewska-Komorska",
     image: "/img/ludzie/komorska.png",
-    bio: `Absolwentka Wydziału Prawa i Administracji UMCS, kierunek Prawo. Ukończyła studia podyplomowe w zakresie mediacji sądowej i pozasądowej na Wydziale Nauk Społecznych KUL, Prawo Gospodarcze i Handlowe na WPiA UMCS oraz Prawo własności intelektualnej na WPiA Uniwersytetu Warszawskiego.
+    bio: `Kontakt: tel. 575762712, jkomorska.pcmlublin@gmail.com
+
+Absolwentka Wydziału Prawa i Administracji UMCS, kierunek Prawo. Ukończyła studia podyplomowe w zakresie mediacji sądowej i pozasądowej na Wydziale Nauk Społecznych KUL, Prawo Gospodarcze i Handlowe na WPiA UMCS oraz Prawo własności intelektualnej na WPiA Uniwersytetu Warszawskiego.
 
 Posiada certyfikaty mediatora Polskiego Centrum Mediacji. Wpisana na listę stałych mediatorów prowadzoną przez Prezesa Sądu Okręgowego w Lublinie, Zamościu i Warszawie oraz do wykazu osób uprawnionych do prowadzenia mediacji w sprawach karnych i nieletnich. Od czerwca 2014 do czerwca 2020 pełniła funkcję wiceprezesa Zarządu PCM Oddziału w Lublinie.
 
-Pasjonatka pozasądowych metod rozwiązywania sporów. O mediacji i zarządzaniu konfliktem pisze na FB w grupie LUB Mediacje i na fp Polskiego Centrum Mediacji Oddział w Lublinie.`,
+Pasjonatka pozasądowych metod rozwiązywania sporów. O mediacji i zarządzaniu konfliktem pisze na FB w grupie LUB Mediacje i na fp Polskiego Centrum Mediacji Oddział w Lublinie.
+
+Obecnie pełniona funkcja: prezes Zarządu PCM Oddział w Lublinie.
+`,
   },
   {
     name: "Robert Kaszczyszyn",
     image: "/picrep.png",
-    bio: `Członek Zespołu do Spraw Wprowadzenia Mediacji w Polsce. Współzałożyciel stowarzyszenia Polskie Centrum Mediacji. Mediacją zajmuje się od 1998 roku.
+    bio: `Kontakt: tel. 608478488, omin@wp.pl
+
+Członek Zespołu do Spraw Wprowadzenia Mediacji w Polsce. Współzałożyciel stowarzyszenia Polskie Centrum Mediacji. Mediacją zajmuje się od 1998 roku.
 
 Prowadzi mediacje w zakresie:
 • mediacji karnych i nieletnich sprawców czynu karalnego
@@ -32,7 +39,9 @@ Certyfikowany trener, szkoleniowiec, doradca do spraw rozwiązywania konfliktów
   {
     name: "Paweł Kłudka",
     image: "/img/ludzie/kludka.png",
-    bio: `Absolwent WPiA UMCS w Lublinie (kierunek prawo). Dyplom studiów podyplomowych Planning & Marketing, University of Illinois at Urbana Champaign (USA). Studia podyplomowe na WPiA Uniwersytetu Łódzkiego – mediacja w sprawach gospodarczych z elementami wiedzy pozaprawnej. Specjalistyczne szkolenia dla mediatorów cywilnych, gospodarczych i karnych w PCM w Warszawie.
+    bio: `Kontakt: tel. 883516592, pkludka.pcmlublin@gmail.com
+
+Absolwent WPiA UMCS w Lublinie (kierunek prawo). Dyplom studiów podyplomowych Planning & Marketing, University of Illinois at Urbana Champaign (USA). Studia podyplomowe na WPiA Uniwersytetu Łódzkiego – mediacja w sprawach gospodarczych z elementami wiedzy pozaprawnej. Specjalistyczne szkolenia dla mediatorów cywilnych, gospodarczych i karnych w PCM w Warszawie.
 
 Stały mediator w sprawach cywilnych, rodzinnych, gospodarczych i pracowniczych przy Sądzie Okręgowym w Lublinie, Zamościu i Warszawie; wpisany do wykazu osób godnych zaufania w sprawach karnych (Prezes Sądu Okręgowego w Lublinie).
 
@@ -47,7 +56,7 @@ Specjalizuje się w mediacjach:
   {
     name: "Magdalena Zatorska",
     image: "/img/ludzie/zatorska.png",
-    bio: `Kontakt: tel. 722 07 67 67, mzatorska.pcmlublin@gmail.com. Adres do korespondencji: 21-002 Natalin, ul. Modrzewiowa 6.
+    bio: `Kontakt: tel. 535562463, mzatorska.pcmlublin@gmail.com. Adres do korespondencji: 21-002 Natalin, ul. Modrzewiowa 6.
 
 Wykształcenie: mgr prawa, WPiA UMCS Lublin, kierunek Prawo (1987). Studia podyplomowe: mediacja sądowa i pozasądowa, KUL (świadectwo VI 2023). Dyplomy mediatora PCM (Warszawa, VI 2023):
 • sprawy rodzinne oraz o rozwód i separację
@@ -65,8 +74,8 @@ Zakres prowadzonych mediacji:
   },
   {
     name: "Maria Leśniak-Gorgol",
-    image: "/picrep.png",
-    bio: `Kontakt: tel. +48 600 149 591, gorgol.radca@gmail.com. Adres: ul. Dolna 3 Maja 3 lok. 112, 20-079 Lublin.
+    image: "/img/ludzie/lesniak-gorgol.png",
+    bio: `Kontakt: tel. 600149591, gorgol.radca@gmail.com. Adres: ul. Obrońców Pokoju 2A lok. 100, 20-030 Lublin.
 
 Wykształcenie:
 • mgr prawa UMCS
@@ -95,32 +104,28 @@ Zakres mediacji:
   {
     name: "Iwona Kloc",
     image: "/picrep.png",
-    bio: `Kontakt: tel. +48 667 326 706, Iwona.kolc.pcmlublin@gmail.com.
+    bio: `Kontakt: tel. 667326706, iwona.kloc.pcmlublin@gmail.com
 
-Wykształcenie:
-• mgr administracji, KUL
-• studia podyplomowe „Mediacja szkolna i sądowa”, UMCS Lublin
+Absolwentka Wydziału Prawa, Prawa Kanonicznego i Administracji KUL (kierunek administracja). Ukończyła studia podyplomowe w zakresie mediacji szkolnej i sądowej na Wydziale Pedagogiki i Psychologii UMCS.
 
-Szkolenia:
-• specjalistyczne szkolenie z mediacji rówieśniczych, szkolnych, oświatowych – Polskie Centrum Mediacji Warszawa
-• „Warsztaty konstruowania ugód” – Centrum Szkoleń Prawnych
-• certyfikat webinaru „Mediacje administracyjne – zagadnienia praktyczne” – Instytut Rozwoju Obszarów Wiejskich
-• szkolenia: „Rozwiązywanie konfliktów”, „Komunikacja w organizacji”, „Prawo pracy” – Izba Administracji Skarbowej w Lublinie
-• webinaria Lubelskie Centrum Arbitrażu i Mediacji KUL: „Komunikacja interpersonalna: umiejętności komunikacyjne i negocjacyjne”, „Podstawy prawne i problemy współczesnej mediacji gospodarczej”, „Mediacja w sprawach pracowniczych – analiza przypadku, symulacja postępowania mediacyjnego”, „Jak prowadzić mediację”, „Praktyczne problemy mediacji w sporach związanych z rozwiązywaniem stosunku pracy”
+Konsultant w sprawach mediacji szkolnych przy Kuratorium Oświaty w Lublinie. Specjalista w zakresie egzekucji administracyjnej. Stały mediator w sprawach cywilnych, rodzinnych, szkolnych, oświatowych, pracowniczych i administracyjnych przy Sądzie Okręgowym w Lublinie; wpisana na listę mediatorów karnych przy Sądzie Okręgowym w Lublinie.
+
+Ukończyła liczne szkolenia z zakresu mediacji:
+• Polskie Centrum Mediacji Warszawa – specjalistyczne szkolenie „Mediacje rówieśnicze, szkolne, oświatowe i mediacja w postępowaniu w sprawach nieletnich”
+• Centrum Szkoleń Prawnych – certyfikaty: „Warsztaty konstruowania ugód”, „Mediacje w sporach budowlanych”
+• Instytut Rozwoju Obszarów Wiejskich – certyfikat „Mediacje administracyjne – zagadnienia praktyczne”
+• Izba Administracji Skarbowej w Lublinie – szkolenia: „Rozwiązywanie konfliktów”, „Komunikacja w organizacji”, „Prawo pracy”
+• Lubelskie Centrum Arbitrażu i Mediacji KUL – „Komunikacja interpersonalna: umiejętności komunikacyjne i negocjacyjne”, „Podstawy prawne i problemy współczesnej mediacji gospodarczej”, „Mediacja w sprawach pracowniczych – analiza przypadku, symulacja postępowania mediacyjnego”, „Jak prowadzić mediację”, „Praktyczne problemy mediacji w sporach związanych z rozwiązywaniem stosunku pracy”
 
 Zakres mediacji:
-• cywilne
-• rodzinne
-• szkolne
-• oświatowe
-• pracownicze
-• administracyjne
-• karne`,
+• cywilne, rodzinne, szkolne, oświatowe, pracownicze, administracyjne, karne`,
   },
   {
     name: "Edward Fiała",
     image: "/img/ludzie/fiala.png",
-    bio: `Wykształcenie:
+    bio: `Kontakt: tel. 661890116, edwardfiala@wp.pl
+
+Wykształcenie:
 • mgr filologii polskiej
 • mgr filozofii chrześcijańskiej – specjalizacja: psychologia, KUL; profesor humanistyki
 • studia podyplomowe „Mediacja sądowa i pozasądowa”, KUL (2022/23)
@@ -135,5 +140,59 @@ Szkolenia specjalistyczne (Polskie Centrum Mediacji – w ramach studiów podypl
 Zakres mediacji:
 • rodzinne
 `,
+  },
+  {
+    name: "Eliza Piłat",
+    image: "/picrep.png",
+    bio: `Kontakt: tel. 606424143, eliza-pt@tlen.pl
+
+Absolwentka Wydziału Prawa i Administracji UMCS w Lublinie, kierunek Prawo.
+
+Ukończyła studia podyplomowe w zakresie zamówień publicznych na UMCS w Lublinie, studia podyplomowe: mediacja sądowa i pozasądowa KUL.
+
+Zakres mediacji:
+• cywilne
+• administracyjne
+• gospodarcze
+• karne
+
+Miejsce prowadzenia mediacji: 20-030 Lublin, ul. Obrońców Pokoju 2 A lok. 100.`,
+  },
+  {
+    name: "Agnieszka Sikora",
+    image: "/img/ludzie/sikora.png",
+    bio: `Kontakt: telefon 501695459, adres e-mail: a.sikora@gskancelaria.pl
+
+Członek Komisji Rewizyjnej Polskiego Centrum Mediacji Oddział w Lublinie.
+
+mgr prawa na Wydziale Prawa i Administracji UMCS w Lublinie, sędzia rodzinny w stanie spoczynku, do 2015 roku wykładowca w WSPiA w Rzeszowie, mediator, przez wiele lat koordynator d/s mediacji w Sądzie Rejonowym. Jako sędzia uczestniczyła w pilotażowym programie Ministerstwa Sprawiedliwości wprowadzającym mediację rówieśniczą w szkołach.
+
+Ukończyła szereg szkoleń organizowanych przez Ministerstwo Sprawiedliwości, Sąd Okręgowy w Lublinie, Krajową Szkołę Sądownictwa i Prokuratury oraz Centrum Szkoleń Prawnych w Warszawie i Partners Polska w Warszawie.
+
+Jako mediator koncentruje się na prowadzeniu mediacji sądowej w sprawach rodzinnych i nieletnich, prowadzi szkolenia z zakresu mediacji rówieśniczej i szkolnej.
+
+Przez okres około 11 lat przeprowadziła około 1200 mediacji zarówno sądowych, jak i umownych.
+
+Miejsce prowadzenia mediacji: 20-030 Lublin, ul. Obrońców Pokoju 2 A lok. 105.`,
+  },
+  {
+    name: "Maria Stępień",
+    image: "/picrep.png",
+    bio: `Kontakt: tel. 697250687, stepienmaria@wp.pl
+
+Absolwentka UMCS w Lublinie, studia podyplomowe: „Mediacja sądowa i pozasądowa” na Wydziale Nauk Społecznych KUL.
+
+Stały mediator przy Sądzie Okręgowym w Lublinie.
+
+Dyplomy mediatora Polskiego Centrum Mediacji w Warszawie:
+• w sprawach pracowniczych z prawa pracy i mediacji w organizacji
+• w sprawach rodzinnych oraz o rozwód i separację
+• w sprawach administracyjnych
+• w sprawach rówieśniczych, szkolnych, oświatowych i nieletniego sprawcy czynu karalnego
+• w sprawach karnych
+
+Zakres mediacji: rodzinne, pracownicze, administracyjne, cywilne, gospodarcze.
+
+Miejsce prowadzenia mediacji: 20-030 Lublin, ul. Obrońców Pokoju 2A lok. 100.`,
   },
 ];

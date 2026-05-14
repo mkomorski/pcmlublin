@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Lato } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
@@ -24,6 +24,8 @@ export const metadata: Metadata = {
   description: DEFAULT_DESCRIPTION,
   keywords: [
     "mediacja",
+    "mediacje Lublin",
+    "mediacja Lublin",
     "mediator",
     "Lublin",
     "Polskie Centrum Mediacji",
@@ -39,29 +41,24 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "pl_PL",
-    url: SITE_URL,
     siteName: SITE_NAME,
-    title: SITE_NAME,
-    description: DEFAULT_DESCRIPTION,
     images: [{ url: "/img/logo.png", width: 150, height: 150, alt: "PCM Lublin" }],
-  },
-  twitter: {
-    card: "summary",
-    title: SITE_NAME,
-    description: DEFAULT_DESCRIPTION,
   },
   robots: {
     index: true,
     follow: true,
     googleBot: { index: true, follow: true },
   },
-  alternates: { canonical: SITE_URL },
-  viewport: "width=device-width, initial-scale=1",
   category: "mediation",
   icons: {
     icon: "/img/logo.png",
     apple: "/img/logo.png",
   },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({

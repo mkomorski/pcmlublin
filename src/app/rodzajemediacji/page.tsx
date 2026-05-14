@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import { buildPageMetadata } from "../seo-config";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
+  path: "rodzajemediacji",
   title: "Rodzaje mediacji",
   description:
     "Mediacje sądowe i pozasądowe: karne, cywilne, rodzinne, gospodarcze, pracownicze. PCM Lublin.",
-};
+});
 
 export default function Rodzajemediacji() {
   return (

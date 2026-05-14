@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import { ContactForm } from "@/components/ContactForm";
+import { buildPageMetadata } from "../seo-config";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
+  path: "kontakt",
   title: "Kontakt",
   description:
-    "Kontakt do PCM Oddział Lublin: ul. Obrońców Pokoju 2A lok. 100, tel. 692-074-422, pcmlublin1@mediator.org.pl. Mapa dojazdu i formularz.",
-};
+    "Kontakt do PCM Oddział Lublin: ul. Obrońców Pokoju 2A lok. 100, tel. 575 762 712, biuro@pcmlublin.pl. Mapa dojazdu i formularz.",
+});
 
 export default function Kontakt() {
   return (
@@ -13,7 +14,7 @@ export default function Kontakt() {
       <h1>Kontakt</h1>
       <h2>Dane kontaktowe</h2>
       <h3>Adres: ul. Obrońców Pokoju 2A lok. 100, 20-030 Lublin</h3>
-      <h3>Telefon: 605722051</h3>
+      <h3>Telefon: 575 762 712</h3>
       <h3>E-mail: biuro@pcmlublin.pl</h3>
 
       <h2>Mapa dojazdu</h2>
@@ -23,9 +24,6 @@ export default function Kontakt() {
         allowFullScreen
         title="Mapa dojazdu"
       />
-
-      <h2>Formularz kontaktowy</h2>
-      <ContactForm />
     </div>
   );
 }

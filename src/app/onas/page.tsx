@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import { buildPageMetadata } from "../seo-config";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
+  path: "onas",
   title: "O nas",
   description:
     "PCM Oddział Lublin – historia, zarząd, czym się zajmujemy. Polskie Centrum Mediacji, mediacje sądowe i pozasądowe w Lublinie.",
-};
+});
 
 export default function Onas() {
   return (
@@ -23,12 +24,18 @@ export default function Onas() {
       </p>
       <h3>Zarząd PCM Oddział w Lublinie</h3>
       <p>
-        <span className="gruby">Joanna Antoszewska-Komorska</span> – Prezes Zarządu<br />
-        <span className="mail">mediator@antoszewska.pl | +48605722051</span><br /><br />
+        <span className="gruby">Joanna Antoszewska-Komorska</span> – obecnie pełniona funkcja: prezes Zarządu PCM Oddział w Lublinie<br />
+        <span className="mail">mediator@antoszewska.pl | 575 762 712</span><br /><br />
         <span className="gruby">Maria Leśniak-Gorgol</span> – Wiceprezes Zarządu<br />
-        <span className="mail">gorgol.radca@gmail.com | +48600149591</span><br /><br />
+        <span className="mail">gorgol.radca@gmail.com | 600149591</span><br /><br />
         <span className="gruby">Magdalena Zatorska</span> – Skarbnik<br />
-        <span className="mail">mzatorska.pcmlublin@gmail.com | +48722076767</span>
+        <span className="mail">mzatorska.pcmlublin@gmail.com | 722076767</span>
+      </p>
+      <h3>Komisja Rewizyjna</h3>
+      <p>
+        <span className="gruby">Edward Fiała</span> – przewodniczący<br />
+        <span className="gruby">Maria Stępień</span> – sekretarz<br />
+        <span className="gruby">Agnieszka Sikora</span> – członek
       </p>
     </div>
   );

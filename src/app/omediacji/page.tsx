@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import { buildPageMetadata } from "../seo-config";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
+  path: "omediacji",
   title: "O mediacji",
   description:
     "Czym jest mediacja, mocne strony i cel mediacji. Polskie Centrum Mediacji Oddział w Lublinie.",
-};
+});
 
 export default function Omediacji() {
   return (

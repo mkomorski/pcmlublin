@@ -1,9 +1,10 @@
-import type { Metadata } from "next";
+import { buildPageMetadata } from "../seo-config";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
+  path: "blog",
   title: "Blog",
   description: "Blog Polskiego Centrum Mediacji Oddział w Lublinie – wkrótce.",
-};
+});
 
 export default function Blog() {
   return (

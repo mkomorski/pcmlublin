@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import { buildPageMetadata } from "../seo-config";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
+  path: "przebieg",
   title: "Przebieg mediacji",
   description:
     "Etapy mediacji – wstępne posiedzenia, posiedzenie z obiema stronami, ugoda. PCM Lublin.",
-};
+});
 
 export default function Przebieg() {
   return (

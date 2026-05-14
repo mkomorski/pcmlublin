@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import { buildPageMetadata } from "../seo-config";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
+  path: "dlaczegomediacja",
   title: "Dlaczego mediacja",
   description:
     "Zalety mediacji – porównanie z sądem i arbitrażem. Dlaczego warto wybrać mediację w Lublinie.",
-};
+});
 
 export default function Dlaczegomediacja() {
   return (

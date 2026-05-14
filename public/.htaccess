@@ -1,0 +1,24 @@
+SetEnv PHP_VER 5_3
+SetEnv REGISTER_GLOBALS 0
+
+# Gdy serwer wchodzi do katalogu (np. /mediatorzy/) – serwuj plik .html zamiast listowania
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Adres z .html przekieruj na czysty URL – wtedy JS i linki działają poprawnie
+  RewriteRule ^index\.html$ / [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+[^?\s]+\.html[\s?] [NC]
+  RewriteRule ^(.+)\.html$ /$1 [R=301,L]
+
+  # Jeśli żądanie prowadzi do KATALOGU i istnieje plik o tej samej nazwie z .html – pokaż plik
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
+
+  # Jeśli żądanie nie jest plikiem ani katalogiem, ale istnieje .html – pokaż go
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+)$ $1.html [L]
+</IfModule>

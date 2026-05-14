@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import { buildPageMetadata } from "../seo-config";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
+  path: "jakskorzystac",
   title: "Jak skorzystać z mediacji",
   description:
     "Jak skorzystać z mediacji – skierowanie sądu lub wniosek o mediację. PCM Oddział w Lublinie.",
-};
+});
 
 export default function Jakskorzystac() {
   return (
