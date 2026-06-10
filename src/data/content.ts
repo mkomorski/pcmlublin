@@ -24,19 +24,6 @@ Obecnie pełniona funkcja: prezes Zarządu PCM Oddział w Lublinie.
 `,
   },
   {
-    name: "Robert Kaszczyszyn",
-    image: "/picrep.png",
-    bio: `Kontakt: tel. 608478488, omin@wp.pl
-
-Członek Zespołu do Spraw Wprowadzenia Mediacji w Polsce. Współzałożyciel stowarzyszenia Polskie Centrum Mediacji. Mediacją zajmuje się od 1998 roku.
-
-Prowadzi mediacje w zakresie:
-• mediacji karnych i nieletnich sprawców czynu karalnego
-• rodzinnych, cywilnych, pracowniczych i gospodarczych
-
-Certyfikowany trener, szkoleniowiec, doradca do spraw rozwiązywania konfliktów oraz superwizor w zakresie mediacji. Przeprowadził kilka tysięcy udokumentowanych mediacji. Wykładowca w dziedzinie mediacji na kilku wyższych uczelniach w Polsce. Członek PCM Oddział w Lublinie.`,
-  },
-  {
     name: "Paweł Kłudka",
     image: "/img/ludzie/kludka.png",
     bio: `Kontakt: tel. 883516592, pkludka.pcmlublin@gmail.com
