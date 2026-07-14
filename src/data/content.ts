@@ -89,9 +89,9 @@ Zakres mediacji:
 • ochrona praw pacjenta i prawo medyczne`,
   },
   {
-    name: "Iwona Kloc",
+    name: "Iwona Dworak",
     image: "/picrep.png",
-    bio: `Kontakt: tel. 667326706, iwona.kloc.pcmlublin@gmail.com
+    bio: `Kontakt: tel. 667326706, iwona.dworak.pcmlublin@gmail.com
 
 Absolwentka Wydziału Prawa, Prawa Kanonicznego i Administracji KUL (kierunek administracja). Ukończyła studia podyplomowe w zakresie mediacji szkolnej i sądowej na Wydziale Pedagogiki i Psychologii UMCS.
 
