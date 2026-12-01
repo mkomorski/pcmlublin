@@ -30,7 +30,7 @@ export default function Koszty() {
           <strong>Zwrotowi podlegają</strong> udokumentowane i niezbędne wydatki mediatora poniesione w związku z przeprowadzeniem mediacji na pokrycie kosztów:
           <ol>
             <li>przejazdów – w wysokości i na warunkach określonych w przepisach dotyczących wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej z tytułu podróży służbowej;</li>
-            <li>najmu pomieszczenia niezbędnego do przeprowadzenia posiedzenia mediacyjnego – w wysokości nieprzekraczającej 110 złotych za jedno posiedzenie (koszt wynajmu pomieszczeń PCM O/Lublin – 100 złotych, Taryfikator Opłat Mediacyjnych PCM O/Lublin I ppkt. 2 lit. c);</li>
+            <li>najmu pomieszczenia niezbędnego do przeprowadzenia posiedzenia mediacyjnego – w wysokości nieprzekraczającej 110 złotych za jedno posiedzenie (koszt wynajmu pomieszczeń PCM O/Lublin – 110 złotych, Taryfikator Opłat Mediacyjnych PCM O/Lublin I ppkt. 2 lit. c);</li>
             <li>korespondencji – w wysokości nieprzekraczającej 50 złotych.</li>
           </ol>
         </li>
@@ -133,12 +133,11 @@ export default function Koszty() {
                 wydatki związane z prowadzeniem postępowania mediacyjnego:
                 <ul style={{ margin: "0.35em 0 0", paddingLeft: "1.25rem" }}>
                   <li>
-                    zryczałtowana kwota za podnajem pomieszczeń PCM O/ w Lublinie – 100 zł
+                    zryczałtowana kwota za podnajem pomieszczeń PCM O/ w Lublinie – 110 zł
                     netto od posiedzenia;
                   </li>
                   <li>
-                    koszt korespondencji na podstawie rachunków/faktur od dostawcy usług
-                    pocztowych;
+                    koszt korespondencji – ryczałt 50 zł netto;
                   </li>
                   <li>
                     inne koszty, w zależności od potrzeby, rozliczane są na podstawie

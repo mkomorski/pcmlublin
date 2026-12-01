@@ -182,4 +182,31 @@ Zakres mediacji: rodzinne, pracownicze, administracyjne, cywilne, gospodarcze.
 
 Miejsce prowadzenia mediacji: 20-030 Lublin, ul. Obrońców Pokoju 2A lok. 100.`,
   },
+  {
+    name: "Andrzej Kucharczuk",
+    image: "/picrep.png",
+    bio: `Kontakt: tel. 601 397 087, andrzej.kucharczuk.pcmlublin@gmail.com, andpol.pl@gmail.com
+Nr legitymacji PCM: 844
+
+Członek Polskiego Centrum Mediacji Oddział w Lublinie.
+
+Wykształcenie:
+• studia magisterskie na kierunku prawo, w dyscyplinie nauki prawne – Uniwersytet Marii Curie-Skłodowskiej w Lublinie
+• studia podyplomowe na Wydziale Pedagogiki i Psychologii UMCS, w zakresie mediacji sądowych i szkolnych, zakończone uzyskaniem uprawnień mediatora
+• studia podyplomowe na Wydziale Prawa i Administracji UMCS – „Prawo Unii Europejskiej – Zarządzanie Projektami Europejskimi”
+• studia magisterskie na Akademii Wychowania Fizycznego w Białej Podlaskiej – kierunek nauczycielski
+• podyplomowe studium oficerskie Straży Granicznej w Kętrzynie
+
+Szkolenia i kursy specjalistyczne:
+• specjalistyczne szkolenie z zakresu mediacji w postępowaniach karnych i w sprawach o wykroczenia, nr 3377/MK/Warszawa/2026 – PCM
+• kurs „Postępowanie w sprawach na podstawie Konwencji haskiej w ujęciu praktycznym”
+• specjalistyczne szkolenie Ministerstwa Spraw Zagranicznych (1998 i 2009) dotyczące kluczowych umów międzynarodowych podpisanych w Hadze, w tym z zakresu spraw rodzinnych, w tym uprowadzenia dziecka oraz dochodzenia alimentów na rzecz dzieci i innych członków rodziny
+• specjalistyczne szkolenie organizowane przez UNICEF „Wszystko o testamentach”
+• uczestnictwo w II edycji Nocnego Kursu Prawa – Wyższa Szkoła Prawa we Wrocławiu
+• specjalistyczne szkolenie „Zaostrzenie kar nakładanych przez PIP za nielegalne zatrudnianie cudzoziemców”
+• specjalistyczny kurs „Jak radzić sobie z lękiem i trudnymi emocjami w kryzysie”
+• specjalistyczny kurs „Przemoc w szkole – przyczyny, diagnozowanie, działanie”
+• specjalistyczny kurs Ministerstwa Spraw Zagranicznych „Obsługa klienta na placówkach międzynarodowych”
+• specjalistyczny kurs Komisji Wspólnot Europejskich z zakresu świadomości turystycznej w PG`,
+  },
 ];
